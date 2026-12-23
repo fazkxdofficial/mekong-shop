@@ -1,0 +1,17 @@
+{
+  "name": "mekong-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Game top-up & Robux storefront (KHQR payments, top-up provider adapters, admin panel, support chat). Zero npm dependencies.",
+  "type": "commonjs",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node scripts/smoke-test.js",
+    "reset-db": "node scripts/reset-db.js"
+  }
+}
